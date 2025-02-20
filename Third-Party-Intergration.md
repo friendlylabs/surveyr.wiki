@@ -11,11 +11,11 @@ This guide explains how to generate an OpenAI API secret key and integrate it wi
 - Navigate to the [OpenAI website](https://platform.openai.com/signup) and sign up for an account.
 - Once you have created an account, log in to the OpenAI platform.
 - Go to the API keys section in your account settings.
-  `<img src="https://magicaidocs.liquid-themes.com/wp-content/uploads/2024/10/openai-api-3.jpg" style="max-width:200" alt="OpenAI API Key" />`
+  <img src="https://magicaidocs.liquid-themes.com/wp-content/uploads/2024/10/openai-api-3.jpg" style="max-width:200" alt="OpenAI API Key" />
 - Click on the "Create API Key" button to generate a new key.
-  `<img src="https://magicaidocs.liquid-themes.com/wp-content/uploads/2024/10/openai-api-5-500x278.jpg" style="max-width:200" alt="Create API Key" />`
+  <img src="https://magicaidocs.liquid-themes.com/wp-content/uploads/2024/10/openai-api-5-500x278.jpg" style="max-width:200" alt="Create API Key" />
 - Enter the name of the API key and select the permissions you want to grant.
-  `<img src="https://magicaidocs.liquid-themes.com/wp-content/uploads/2024/10/openai-api-4.jpg" style="max-width:200" alt="Create API Key" />`
+  <img src="https://magicaidocs.liquid-themes.com/wp-content/uploads/2024/10/openai-api-4.jpg" style="max-width:200" alt="Create API Key" />
 - Click on the "Create" button to generate the API key.
 - Copy the generated API key and store it securely in a safe location.
 - In Surveyr, navigate to the `.env` file and add the following environment variable:
